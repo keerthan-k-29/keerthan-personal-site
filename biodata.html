@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#edf3f9">
-  <meta name="description" content="Personal interests and languages from Keerthan K.'s bio-data.">
-  <title>Personal Bio-data</title>
+  <meta name="theme-color" content="#f6f3f4">
+  <meta name="description" content="Personal details, profile links, and interests of Keerthan K.">
+  <title>Keerthan K. — Bio-data</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=9">
+  <link rel="stylesheet" href="styles.css?v=10">
   <script defer src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
   <script defer src="script.js"></script>
 </head>
@@ -17,28 +17,30 @@
   <a class="skip-link" href="#main">Skip to bio-data</a>
   <header class="warm-header"><nav class="warm-nav container" aria-label="Page navigation">
     <a class="warm-logo" href="index.html">K<span>.</span></a>
-    <div class="warm-nav-links"><a href="resume.html?v=9">Resume</a><a class="warm-current" href="biodata.html?v=5">Bio-data</a></div>
+    <div class="warm-nav-links"><a href="index.html">Home</a><a href="resume.html?v=10">Resume</a><a class="warm-current" href="biodata.html?v=6">Bio-data</a></div>
   </nav></header>
-  <main id="main">
-    <section class="warm-hero biodata-hero bio-theme-hero container">
-      <div class="warm-hero-copy reveal">
-        <p class="warm-kicker">BIO-DATA / PERSONAL PROFILE</p>
-        <h1>A little <em>more me.</em></h1>
-        <p class="warm-lead">Beyond the academic and project details in my resume, these are the languages I speak and the subjects I enjoy exploring.</p>
-      </div>
-      <div class="bio-art reveal" aria-hidden="true"><span class="bio-art-ring ring-a"></span><span class="bio-art-ring ring-b"></span><span class="bio-art-orbit"></span><span class="bio-art-star">✳</span><span class="bio-art-number">02</span></div>
+  <main id="main" class="bio-main container">
+    <section class="bio-profile-hero reveal">
+      <div class="bio-profile-copy"><p class="bio-profile-eyebrow">PERSONAL PROFILE / 01</p><h1>Keerthan <em>K.</em></h1><p class="bio-profile-summary">Computer Science &amp; Engineering student · Bengaluru, India</p></div>
+      <div class="bio-profile-photo"><img src="assets/keerthan-photo.jpeg" alt="Portrait of Keerthan"></div>
     </section>
-    <section class="warm-content biodata-content container">
-      <div class="bio-content-grid">
-        <section class="bio-info-panel bio-languages reveal"><p class="bio-kicker">01 / COMMUNICATION</p><h2>Languages</h2><p class="bio-panel-intro">Languages I speak</p>
-          <ul class="bio-language-list"><li><span>01</span><strong>English</strong><i>EN</i></li><li><span>02</span><strong>Kannada</strong><i>KN</i></li><li><span>03</span><strong>Hindi</strong><i>HI</i></li></ul>
-        </section>
-        <section class="bio-info-panel bio-interests reveal"><p class="bio-kicker">02 / CURIOSITY</p><h2>Interests</h2><p class="bio-panel-intro">Topics I enjoy learning about</p>
-          <div class="bio-interest-list"><article><span class="bio-interest-mark">01</span><div><h3>Software development</h3><p>Designing and building useful applications.</p></div></article><article><span class="bio-interest-mark">02</span><div><h3>Artificial intelligence &amp; machine learning</h3><p>Exploring how intelligent systems can address practical problems.</p></div></article><article><span class="bio-interest-mark">03</span><div><h3>Problem-solving</h3><p>Breaking down questions and finding clear solutions.</p></div></article></div>
-        </section>
-      </div>
+    <section class="bio-details-section reveal"><div class="bio-section-heading"><p>AT A GLANCE</p><h2>Personal details</h2></div>
+      <dl class="bio-personal-grid">
+        <div><dt>Full name</dt><dd>Keerthan K.</dd></div>
+        <div><dt>Location</dt><dd>Bengaluru, Karnataka, India</dd></div>
+        <div><dt>Email</dt><dd><a href="mailto:kkeerthan006@gmail.com">kkeerthan006@gmail.com ↗</a></dd></div>
+        <div><dt>Phone</dt><dd><a href="tel:+918088284750">+91 80882 84750 ↗</a></dd></div>
+      </dl>
+    </section>
+    <section class="bio-social-interest-grid">
+      <section class="bio-details-section bio-links-section reveal"><div class="bio-section-heading"><p>FIND ME ONLINE</p><h2>Profile links</h2></div>
+        <div class="bio-profile-links"><a href="https://www.linkedin.com/in/keerthan-k-439872336" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span><b>↗</b><small>linkedin.com/in/keerthan-k-439872336</small></a><a href="https://github.com/keerthan-k-29" target="_blank" rel="noopener noreferrer"><span>GitHub</span><b>↗</b><small>github.com/keerthan-k-29</small></a></div>
+      </section>
+      <section class="bio-details-section bio-interests-section reveal"><div class="bio-section-heading"><p>WHAT I ENJOY</p><h2>Interests</h2></div>
+        <div class="bio-interest-chips"><span>Software development</span><span>Artificial intelligence &amp; machine learning</span><span>Problem-solving</span><span>Building useful applications</span></div>
+      </section>
     </section>
   </main>
-  <footer class="warm-footer bio-footer"><div class="container"><a class="warm-logo" href="index.html">K<span>.</span></a><p>Bio-data · Personal interests</p><a href="resume.html?v=9">Return to resume →</a></div></footer>
+  <footer class="warm-footer bio-footer"><div class="container"><a class="warm-logo" href="index.html">K<span>.</span></a><p>Keerthan K. · Bio-data · <span id="year">2026</span></p><a href="resume.html?v=10">View resume →</a></div></footer>
 </body>
 </html>
