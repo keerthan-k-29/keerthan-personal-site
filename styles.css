@@ -97,3 +97,31 @@
 .bio-note-card p:last-child{font-size:10px;line-height:1.75;color:#e2ebe0;margin:0;max-width:680px}
 @media(max-width:760px){.bio-details-grid{grid-template-columns:repeat(2,1fr)}.biodata-hero{min-height:420px}}
 @media(max-width:560px){.biodata-hero{min-height:0}.bio-details-grid{gap:8px}.bio-detail-card{min-height:99px;padding:14px 12px}.bio-detail-card strong{font-size:10px}.bio-note-card{padding:19px 17px;gap:12px}.bio-note-card h2{font-size:18px}.biodata-lower-grid{margin-top:14px}}
+.warm-resume.bio-theme{--warm-cream:#edf3f9;--warm-paper:#fff;--warm-green:#25456b;--warm-green-dark:#1c3049;--warm-sage:#667d96;--warm-terracotta:#d27055;--warm-line:#d8e1ec;background:var(--warm-cream);color:var(--warm-green-dark)}
+.bio-theme .warm-header{background:#f8fbff;border-color:#dce6f0}
+.bio-theme .warm-hero{background:linear-gradient(125deg,#fff 45%,#f4f7fc);border-color:#dce5ef;box-shadow:0 22px 60px #263e5b12}
+.bio-theme .warm-kicker,.bio-theme .warm-section-label,.bio-kicker{color:#bc7652}
+.bio-theme .warm-hero h1 em{color:#d27055}
+.bio-theme .warm-nav-links a{color:#28466c}
+.bio-theme .warm-nav-links .warm-current{color:#d27055}
+.bio-theme .warm-footer{background:#e6eef7;border-color:#d2deeb}
+.bio-theme .warm-section{border-color:#d5e0ec}
+.bio-theme .warm-section h2{color:#25456b}
+.biodata-hero{min-height:390px;grid-template-columns:1.2fr .8fr}
+.bio-art{position:relative;justify-self:end;width:min(260px,100%);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 50% 50%,#fff 0 40%,#e7eef8 40.5% 64%,#d5e2f1 64.5%);display:grid;place-items:center}
+.bio-art-ring{position:absolute;border:1px solid #93acc7;border-radius:50%;inset:8%}.ring-b{inset:20%;border-style:dashed;border-color:#cc8a69}
+.bio-art-orbit{position:absolute;width:52px;height:52px;border-radius:17px;background:#264b75;transform:rotate(-12deg);box-shadow:0 10px 25px #1b3a5a30}
+.bio-art-star{position:absolute;z-index:1;color:#f4b095;font-size:25px;transform:translate(17px,-18px)}
+.bio-art-number{position:absolute;right:0;bottom:4%;font:700 11px var(--display);letter-spacing:2px;color:#6782a0}
+.bio-content-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:20px}
+.bio-info-panel{padding:26px 28px;background:#fff;border:1px solid #d9e3ee;border-radius:11px;box-shadow:0 14px 32px #243e5a0b}
+.bio-kicker{font-size:9px;font-weight:700;letter-spacing:1.7px;margin:0 0 8px}
+.bio-info-panel h2{font:700 25px 'Playfair Display',Georgia,serif;color:#25456b;margin:0 0 3px}
+.bio-panel-intro{font-size:10px;color:#8292a6;margin:0 0 17px}
+.bio-language-list{list-style:none;padding:0;margin:0}.bio-language-list li{display:grid;grid-template-columns:27px 1fr 35px;align-items:center;gap:9px;padding:12px 0;border-top:1px solid #e6edf4}
+.bio-language-list li>span{font:italic 12px 'Playfair Display',Georgia,serif;color:#cf7957}.bio-language-list strong{font:600 13px var(--display);color:#2b4668}.bio-language-list i{font:700 8px var(--sans);letter-spacing:1px;color:#8295ab;text-align:right}
+.bio-interest-list{display:grid;gap:10px}.bio-interest-list article{display:flex;align-items:flex-start;gap:12px;padding:12px;background:#f3f7fb;border-radius:7px}.bio-interest-mark{flex:none;display:grid;place-items:center;width:26px;height:26px;border-radius:8px;background:#dce8f4;color:#30547b;font:700 9px var(--display)}
+.bio-interest-list h3{font:700 11px var(--display);color:#294668;margin:0 0 3px}.bio-interest-list p{font-size:9px;line-height:1.55;color:#788ba1;margin:0}
+.bio-footer{margin-top:10px}
+@media(max-width:760px){.biodata-hero{grid-template-columns:1fr .65fr;min-height:340px}.bio-content-grid{grid-template-columns:.85fr 1.15fr;gap:12px}.bio-info-panel{padding:22px 18px}}
+@media(max-width:560px){.biodata-hero{grid-template-columns:1fr;min-height:0}.bio-art{grid-row:1;width:155px;justify-self:center;margin:4px 0 7px}.bio-art-orbit{width:38px;height:38px;border-radius:13px}.bio-art-star{font-size:18px;transform:translate(12px,-12px)}.bio-hero-copy{grid-row:2}.bio-content-grid{grid-template-columns:1fr;gap:11px}.bio-info-panel{padding:21px 19px}.bio-language-list li{padding:10px 0}}
