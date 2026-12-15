@@ -76,3 +76,24 @@
 @media(max-width:760px){.warm-hero{padding:45px 38px;grid-template-columns:minmax(0,1.3fr) minmax(160px,.7fr);gap:23px}.warm-hero h1{font-size:60px}.warm-section-grid{gap:28px}.warm-project-grid{grid-template-columns:1fr 1fr}.warm-project:last-child{grid-column:1/-1;min-height:190px}}
 @media(max-width:560px){.warm-header{height:65px}.warm-nav-links{gap:13px;font-size:10px}.warm-download{padding:8px 10px}.warm-hero{margin-top:18px;margin-bottom:28px;min-height:0;padding:29px 23px;border-radius:22px;grid-template-columns:1fr;gap:24px}.warm-hero-copy{grid-row:2}.warm-photo-wrap{grid-row:1;justify-self:center;width:170px}.warm-photo{border-width:6px}.warm-photo>span{font-size:34px}.warm-kicker{font-size:8px;letter-spacing:1.5px;margin-bottom:11px}.warm-hero h1{font-size:52px;letter-spacing:-2.5px}.warm-lead{font-size:14px;line-height:1.75;margin:14px 0 18px}.warm-pills{gap:7px}.warm-pills a{min-height:37px;padding:0 14px;font-size:10px}.warm-location{font-size:9px;line-height:1.7}.warm-section-grid{grid-template-columns:1fr;gap:0}.warm-section{padding:20px 0}.warm-section h2{font-size:21px}.warm-project-grid{grid-template-columns:1fr}.warm-project,.warm-project:last-child{grid-column:auto;min-height:0}.warm-project{padding:18px}.warm-heading-row>span{font-size:8px}.warm-footer>.container{min-height:66px}.warm-footer p{font-size:8px}}
 @media(prefers-reduced-motion:reduce){.warm-project,.warm-pills a{transition:none}}
+.biodata-hero{min-height:450px}.biodata-hero .warm-lead{max-width:570px}
+.biodata-content{padding-bottom:70px}
+.bio-details-section{border-top:0;padding-top:12px}
+.bio-details-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.bio-detail-card{position:relative;min-height:113px;padding:17px 16px;background:var(--warm-paper);border:1px solid #e7e4d8;border-radius:9px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:4px;transition:transform .2s,box-shadow .2s,border-color .2s}
+.bio-detail-card:hover{transform:translateY(-3px);box-shadow:0 11px 25px #41534210;border-color:#d4ddc9}
+.bio-detail-icon{position:absolute;right:13px;top:11px;color:var(--warm-terracotta);font-size:14px}
+.bio-detail-label{font-size:9px;letter-spacing:.4px;color:#8b9685}
+.bio-detail-card strong{font:700 11px/1.55 var(--display);color:var(--warm-green-dark);overflow-wrap:anywhere;padding-right:10px}
+.bio-detail-card a{color:inherit}
+.biodata-lower-grid{margin-top:24px}
+.language-pills,.interest-pills{display:flex;flex-wrap:wrap;gap:8px}
+.language-pills span,.interest-pills span{padding:8px 13px;border:1px solid #dce2d4;border-radius:18px;background:#f0f3e9;color:#536c53;font-size:10px;font-weight:600}
+.interest-pills span:nth-child(2){background:#faeee7;border-color:#efdbcf;color:#9d6c54}
+.bio-note-card{display:flex;align-items:flex-start;gap:17px;margin-top:25px;padding:24px 26px;background:var(--warm-green);border-radius:11px;color:#fff}
+.bio-note-star{display:grid;place-items:center;flex:none;width:34px;height:34px;background:#ffffff1c;border-radius:10px;color:#f1b59a;font-size:19px}
+.bio-note-card .warm-section-label{color:#edb69d;margin-bottom:6px}
+.bio-note-card h2{font:700 20px 'Playfair Display',Georgia,serif;margin:0 0 7px;color:white}
+.bio-note-card p:last-child{font-size:10px;line-height:1.75;color:#e2ebe0;margin:0;max-width:680px}
+@media(max-width:760px){.bio-details-grid{grid-template-columns:repeat(2,1fr)}.biodata-hero{min-height:420px}}
+@media(max-width:560px){.biodata-hero{min-height:0}.bio-details-grid{gap:8px}.bio-detail-card{min-height:99px;padding:14px 12px}.bio-detail-card strong{font-size:10px}.bio-note-card{padding:19px 17px;gap:12px}.bio-note-card h2{font-size:18px}.biodata-lower-grid{margin-top:14px}}
