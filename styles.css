@@ -125,3 +125,74 @@
 .bio-footer{margin-top:10px}
 @media(max-width:760px){.biodata-hero{grid-template-columns:1fr .65fr;min-height:340px}.bio-content-grid{grid-template-columns:.85fr 1.15fr;gap:12px}.bio-info-panel{padding:22px 18px}}
 @media(max-width:560px){.biodata-hero{grid-template-columns:1fr;min-height:0}.bio-art{grid-row:1;width:155px;justify-self:center;margin:4px 0 7px}.bio-art-orbit{width:38px;height:38px;border-radius:13px}.bio-art-star{font-size:18px;transform:translate(12px,-12px)}.bio-hero-copy{grid-row:2}.bio-content-grid{grid-template-columns:1fr;gap:11px}.bio-info-panel{padding:21px 19px}.bio-language-list li{padding:10px 0}}
+
+/* Final resume theme: crisp navy, electric blue and aqua */
+.warm-resume:not(.bio-theme){--warm-cream:#f2f5fa;--warm-paper:#fff;--warm-green:#193458;--warm-green-dark:#182944;--warm-sage:#63758e;--warm-terracotta:#4269f5;--warm-line:#d8e1ed;background:#f2f5fa;color:#182944}
+.warm-resume:not(.bio-theme) .warm-header{background:#fff;border-bottom:1px solid #dbe3ed}
+.warm-resume:not(.bio-theme) .warm-logo{color:#193458}
+.warm-resume:not(.bio-theme) .warm-nav-links{color:#3e5573}
+.warm-resume:not(.bio-theme) .warm-download{color:#fff;background:#4269f5;border-color:#4269f5;border-radius:5px}
+.warm-resume:not(.bio-theme) .warm-download span{color:#b9fff0}
+.warm-resume:not(.bio-theme) .warm-hero{min-height:475px;padding:58px 64px;margin-top:36px;margin-bottom:44px;grid-template-columns:minmax(0,1.45fr) minmax(230px,.72fr);background:linear-gradient(125deg,#142b4b,#203e69 72%,#245277);border:0;border-radius:9px;box-shadow:0 22px 48px #1b355522}
+.warm-resume:not(.bio-theme) .warm-kicker{color:#a9bdd8}
+.warm-resume:not(.bio-theme) .warm-hero h1{color:#fff;font-family:var(--display);letter-spacing:-4px}
+.warm-resume:not(.bio-theme) .warm-hero h1 em{font-family:'Playfair Display',Georgia,serif;color:#84ead8;font-style:italic;letter-spacing:-2px}
+.warm-resume:not(.bio-theme) .warm-lead{color:#e0e8f3}
+.warm-resume:not(.bio-theme) .warm-pills a{background:#ffffff12;border-color:#ffffff46;color:#fff;border-radius:5px}
+.warm-resume:not(.bio-theme) .warm-pills a:hover{background:#ffffff25}
+.warm-resume:not(.bio-theme) .warm-location{color:#bdcce0}
+.warm-resume:not(.bio-theme) .warm-photo{border:5px solid #82ead8;border-radius:9px;background:#fff;box-shadow:0 17px 42px #080f1e55}
+.warm-resume:not(.bio-theme) .photo-caption{color:#b8cadf}
+.warm-resume:not(.bio-theme) .photo-caption-dot{background:#82ead8}
+.warm-resume:not(.bio-theme) .warm-section{border-top-color:#ccd7e5}
+.warm-resume:not(.bio-theme) .warm-section h2{font-family:var(--display);color:#193458;letter-spacing:-.6px}
+.warm-resume:not(.bio-theme) .warm-section-label{color:#4269f5}
+.warm-resume:not(.bio-theme) .warm-entry h3,.warm-resume:not(.bio-theme) .warm-project h3{color:#193458}
+.warm-resume:not(.bio-theme) .warm-detail strong{color:#4269f5}
+.warm-resume:not(.bio-theme) .warm-project{background:#fff;border-color:#d9e2ed;border-radius:6px}
+.warm-resume:not(.bio-theme) .warm-project:hover{box-shadow:0 14px 32px #18325016;border-color:#9eafea}
+.warm-resume:not(.bio-theme) .warm-project-type{color:#4269f5}
+.warm-resume:not(.bio-theme) .warm-tags span{background:#eaf0ff;color:#3c59c3;border-radius:3px}
+.warm-resume:not(.bio-theme) .warm-list li{border-left-color:#4269f5}
+.warm-resume:not(.bio-theme) .warm-list strong{color:#25466c}
+.warm-resume:not(.bio-theme) .warm-list span{color:#6c7f97}
+.warm-resume:not(.bio-theme) .warm-footer{background:#e7edf5;border-color:#d5dfeb}
+.warm-resume:not(.bio-theme) .warm-contact-link{color:#355bd8}
+
+/* Bio-data has its own plum, coral and lavender identity */
+.warm-resume.bio-theme{--warm-cream:#f2edfa;--warm-paper:#fff9fb;--warm-green:#392650;--warm-green-dark:#2c203d;--warm-sage:#887a98;--warm-terracotta:#ef6b78;--warm-line:#dfd3eb;background:#f2edfa;color:#2c203d}
+.bio-theme .warm-header{background:#30213f;border-color:#30213f}
+.bio-theme .warm-logo{color:#fff5f6}
+.bio-theme .warm-logo span{color:#ff8f99}
+.bio-theme .warm-nav-links,.bio-theme .warm-nav-links a{color:#f1eafa}
+.bio-theme .warm-nav-links .warm-current{color:#ff9da4}
+.bio-theme .warm-hero{min-height:410px;margin-top:36px;margin-bottom:44px;padding:56px 62px;background:linear-gradient(128deg,#312140,#4a2c54 68%,#66394f);border:0;border-radius:9px;box-shadow:0 22px 48px #31214027}
+.bio-theme .warm-kicker,.bio-theme .warm-section-label,.bio-theme .bio-kicker{color:#ff9aa0}
+.bio-theme .warm-hero h1{color:#fff6fb;font-family:var(--display);letter-spacing:-2.5px}
+.bio-theme .warm-hero h1 em{color:#ff9aa0;font-family:'Playfair Display',Georgia,serif;font-style:italic}
+.bio-theme .warm-lead{color:#e8deef}
+.bio-theme .bio-art{background:radial-gradient(circle at 50% 50%,#fff8fa 0 39%,#efdae8 39.5% 62%,#c7a5d4 62.5%);box-shadow:0 12px 34px #1d122a50}
+.bio-theme .bio-art-ring{border-color:#8b69a3}
+.bio-theme .bio-art .ring-b{border-color:#e76d79}
+.bio-theme .bio-art-orbit{background:#e96679;box-shadow:0 10px 25px #3b1d4a40}
+.bio-theme .bio-art-star{color:#f5b778}
+.bio-theme .bio-art-number{color:#f1d9ed}
+.bio-theme .bio-content-grid{gap:18px}
+.bio-theme .bio-info-panel{background:#fff9fc;border-color:#e2d5e8;border-radius:8px;box-shadow:0 14px 32px #38234e12}
+.bio-theme .bio-info-panel h2{color:#392650}
+.bio-theme .bio-panel-intro{color:#897995}
+.bio-theme .bio-language-list li{border-color:#ece2ef}
+.bio-theme .bio-language-list li>span{color:#e96679}
+.bio-theme .bio-language-list strong{color:#392650}
+.bio-theme .bio-language-list i{color:#94839e}
+.bio-theme .bio-interest-list article{background:#f1eaf7}
+.bio-theme .bio-interest-mark{background:#5b3976;color:#fff0f5}
+.bio-theme .bio-interest-list article:nth-child(2){background:#f9e9eb}
+.bio-theme .bio-interest-list article:nth-child(2) .bio-interest-mark{background:#e96679}
+.bio-theme .bio-interest-list h3{color:#392650}
+.bio-theme .bio-interest-list p{color:#786983}
+.bio-theme .warm-footer{background:#30213f;border-color:#30213f}
+.bio-theme .warm-footer .warm-logo{color:#fff5f6}
+.bio-theme .warm-footer p,.bio-theme .warm-footer>a:last-child{color:#d7cadd}
+@media(max-width:760px){.warm-resume:not(.bio-theme) .warm-hero{padding:44px 38px}.bio-theme .warm-hero{padding:42px 36px}}
+@media(max-width:560px){.warm-resume:not(.bio-theme) .warm-hero{padding:29px 22px;margin-top:18px;margin-bottom:28px}.bio-theme .warm-hero{padding:28px 22px;margin-top:18px;margin-bottom:28px}.bio-theme .warm-nav-links{color:#fff}}
